@@ -9,6 +9,9 @@ module abshell.abshell {
     exports code.eris.abshell.commandlets;
     exports code.eris.abshell.error;
 
+    // only for testing.
+    exports code.eris.abshell.parsing to abshell.test;
+
     uses CommandletService;
 
     provides CommandletService with

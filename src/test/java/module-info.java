@@ -10,4 +10,3 @@ module abshell.test {
 
     provides code.eris.abshell.commandlets.CommandletService with TestCommandlet;
 }
-
